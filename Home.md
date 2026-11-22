@@ -1,7 +1,7 @@
 # InitPHP Validation — Wiki
 
 Welcome to the official documentation for **`initphp/validation`** — a fast,
-dependency-free data-validation library for **PHP 8.1+**.
+dependency-free data-validation library for **PHP 8.2+**.
 
 You describe what each field should look like with a small rule DSL, callbacks,
 or your own named rules, and get back localized error messages.
@@ -84,7 +84,7 @@ if (!$valid) {
 ## Package metadata
 
 - **License**: MIT
-- **Minimum PHP**: 8.1
+- **Minimum PHP**: 8.2
 - **Required extensions**: `ext-mbstring`
 - **Runtime dependencies**: none
 - **Packagist**: [`initphp/validation`](https://packagist.org/packages/initphp/validation)

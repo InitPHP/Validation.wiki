@@ -118,4 +118,4 @@ add manual errors *after* validating.
 ## Next
 
 - [Localization](Localization) — translate messages or ship your own language.
-- [Rules Reference](Rules-Reference) — the default message each rule uses.
+- [Rules Reference](Rules-Reference) — every built-in rule and its arguments.

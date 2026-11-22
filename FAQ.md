@@ -61,7 +61,9 @@ your own language directory — see [Localization](Localization).
 
 ### Which PHP versions are supported?
 
-PHP 8.1 and newer, with `ext-mbstring`. Older 7.x runtimes need the 1.x line.
+PHP 8.2 and newer, with `ext-mbstring`. CI runs 8.2, 8.3, 8.4 and 8.5. Older
+runtimes need an earlier release: 2.0.0 supports PHP 8.1, and the 1.x line
+supports PHP 7.4.
 
 ### Is this a PSR validation implementation?
 

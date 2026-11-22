@@ -358,4 +358,4 @@ $v->rule('email|backup_email', 'optional|mail');
 - [Optional Fields](Optional-Fields) — the `optional` pseudo-rule in depth.
 - [Callable & Custom Rules](Callable-and-Custom-Rules) — when the built-ins are
   not enough.
-- [Error Messages](Error-Messages) — the message each rule produces.
+- [Error Messages](Error-Messages) — placeholders, labels and custom messages.

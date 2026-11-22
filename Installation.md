@@ -2,7 +2,7 @@
 
 ## Requirements
 
-- **PHP 8.1 or newer**
+- **PHP 8.2 or newer**
 - **`ext-mbstring`** (used for Unicode-aware length and case handling)
 - No runtime dependencies beyond the PHP core
 
